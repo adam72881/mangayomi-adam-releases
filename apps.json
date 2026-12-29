@@ -1,0 +1,33 @@
+{
+  "name": "Mangayomi Adam",
+  "identifier": "com.adam72881.mangayomi.source",
+  "sourceURL": "https://raw.githubusercontent.com/adam72881/mangayomi-adam-releases/main/apps.json",
+  "iconURL": "https://raw.githubusercontent.com/adam72881/mangayomi-adam-releases/main/icon.png",
+  "apps": [
+    {
+      "name": "Mangayomi",
+      "bundleIdentifier": "com.kodjodevf.mangayomi",
+      "developerName": "Adam",
+      "subtitle": "Versione personale",
+      "localizedDescription": "Mangayomi personale di Adam.",
+      "iconURL": "https://raw.githubusercontent.com/adam72881/mangayomi-adam-releases/main/icon.png",
+      "version": "0.9.98",
+      "buildVersion": "134",
+      "versionDate": "2026-12-29",
+      "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-134/Mangayomi-0.9.98-134.ipa",
+      "size": 115476491,
+      "versions": [
+        {
+          "version": "0.9.98",
+          "buildVersion": "134",
+          "date": "2026-12-29",
+          "localizedDescription": "Build 134 di prova.",
+          "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-134/Mangayomi-0.9.98-134.ipa",
+          "size": 115476491,
+          "minOSVersion": "15.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
