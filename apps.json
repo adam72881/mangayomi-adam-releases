@@ -12,11 +12,20 @@
       "localizedDescription": "Mangayomi personale di Adam.",
       "iconURL": "https://raw.githubusercontent.com/adam72881/mangayomi-adam-releases/main/icon.png",
       "version": "0.9.98",
-      "buildVersion": "134",
+      "buildVersion": "135",
       "versionDate": "2026-12-29",
-      "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-134/Mangayomi-0.9.98-134.ipa",
-      "size": 115476491,
+      "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-135/Mangayomi-0.9.98-135.ipa",
+      "size": 115520652,
       "versions": [
+        {
+          "version": "0.9.98",
+          "buildVersion": "135",
+          "date": "2026-12-29",
+          "localizedDescription": "Versione 0.9.98, build 135.",
+          "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-135/Mangayomi-0.9.98-135.ipa",
+          "size": 115520652,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.98",
           "buildVersion": "134",
