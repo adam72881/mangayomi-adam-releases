@@ -12,11 +12,20 @@
       "localizedDescription": "Mangayomi personale di Adam.",
       "iconURL": "https://raw.githubusercontent.com/adam72881/mangayomi-adam-releases/main/icon.png",
       "version": "0.9.98",
-      "buildVersion": "136",
+      "buildVersion": "137",
       "versionDate": "2026-12-30",
-      "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-136/Mangayomi-0.9.98-136.ipa",
-      "size": 133228798,
+      "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-137/Mangayomi-0.9.98-137.ipa",
+      "size": 133232889,
       "versions": [
+        {
+          "version": "0.9.98",
+          "buildVersion": "137",
+          "date": "2026-12-30",
+          "localizedDescription": "Versione 0.9.98, build 137: le schede e l'aggiornamento della libreria non vengono più annullati dall'app.",
+          "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-137/Mangayomi-0.9.98-137.ipa",
+          "size": 133232889,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.98",
           "buildVersion": "136",
