@@ -12,11 +12,20 @@
       "localizedDescription": "Mangayomi personale di Adam.",
       "iconURL": "https://raw.githubusercontent.com/adam72881/mangayomi-adam-releases/main/icon.png",
       "version": "0.9.98",
-      "buildVersion": "137",
+      "buildVersion": "138",
       "versionDate": "2026-12-30",
-      "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-137/Mangayomi-0.9.98-137.ipa",
-      "size": 133232889,
+      "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-138/Mangayomi-0.9.98-138.ipa",
+      "size": 133232884,
       "versions": [
+        {
+          "version": "0.9.98",
+          "buildVersion": "138",
+          "date": "2026-12-30",
+          "localizedDescription": "Versione 0.9.98, build 138: schede non più annullate, niente crash al ricaricamento, niente blocco all'apertura, sblocco Cloudflare automatico.",
+          "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-138/Mangayomi-0.9.98-138.ipa",
+          "size": 133232884,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.98",
           "buildVersion": "137",
