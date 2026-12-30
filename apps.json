@@ -12,11 +12,20 @@
       "localizedDescription": "Mangayomi personale di Adam.",
       "iconURL": "https://raw.githubusercontent.com/adam72881/mangayomi-adam-releases/main/icon.png",
       "version": "0.9.98",
-      "buildVersion": "138",
+      "buildVersion": "139",
       "versionDate": "2026-12-30",
-      "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-138/Mangayomi-0.9.98-138.ipa",
-      "size": 133232884,
+      "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-139/Mangayomi-0.9.98-139.ipa",
+      "size": 133269679,
       "versions": [
+        {
+          "version": "0.9.98",
+          "buildVersion": "139",
+          "date": "2026-12-30",
+          "localizedDescription": "Filtri più reattivi, verifiche dei siti con un solo nuovo tentativo, video apribili dalla Discussione e ripresa delle pagine di SimpCity. Corrette le durate e le segnalazioni del lettore.",
+          "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-139/Mangayomi-0.9.98-139.ipa",
+          "size": 133269679,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.98",
           "buildVersion": "138",
