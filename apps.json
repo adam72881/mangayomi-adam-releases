@@ -12,11 +12,20 @@
       "localizedDescription": "Mangayomi personale di Adam.",
       "iconURL": "https://raw.githubusercontent.com/adam72881/mangayomi-adam-releases/main/icon.png",
       "version": "0.9.98",
-      "buildVersion": "135",
-      "versionDate": "2026-12-29",
-      "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-135/Mangayomi-0.9.98-135.ipa",
-      "size": 115520652,
+      "buildVersion": "136",
+      "versionDate": "2026-12-30",
+      "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-136/Mangayomi-0.9.98-136.ipa",
+      "size": 133228798,
       "versions": [
+        {
+          "version": "0.9.98",
+          "buildVersion": "136",
+          "date": "2026-12-30",
+          "localizedDescription": "Versione 0.9.98, build 136: forum e traduzione, cookie persistenti, Liquid Glass, filtri, login SimpCity, sessioni, backup, episodi e player.",
+          "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-136/Mangayomi-0.9.98-136.ipa",
+          "size": 133228798,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.98",
           "buildVersion": "135",
