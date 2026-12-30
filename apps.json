@@ -24,7 +24,7 @@
           "localizedDescription": "Filtri più reattivi, verifiche dei siti con un solo nuovo tentativo, video apribili dalla Discussione e ripresa delle pagine di SimpCity. Corrette le durate e le segnalazioni del lettore.",
           "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-139/Mangayomi-0.9.98-139.ipa",
           "size": 133269679,
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.5"
         },
         {
           "version": "0.9.98",
