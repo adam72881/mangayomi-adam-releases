@@ -12,11 +12,20 @@
       "localizedDescription": "Mangayomi personale di Adam.",
       "iconURL": "https://raw.githubusercontent.com/adam72881/mangayomi-adam-releases/main/icon.png",
       "version": "0.9.98",
-      "buildVersion": "140",
+      "buildVersion": "141",
       "versionDate": "2026-12-30",
-      "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-140/Mangayomi-0.9.98-140.ipa",
-      "size": 133310927,
+      "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-141/Mangayomi-0.9.98-141.ipa",
+      "size": 133349488,
       "versions": [
+        {
+          "version": "0.9.98",
+          "buildVersion": "141",
+          "date": "2026-12-30",
+          "localizedDescription": "Nuova sorgente per gli aggiornamenti. Corretti gli avvisi di verifica, la gestione degli episodi, le anteprime dei forum e il lettore degli album. Migliorati traduzione e messaggi della riproduzione.",
+          "downloadURL": "https://github.com/adam72881/mangayomi-adam-releases/releases/download/v0.9.98-141/Mangayomi-0.9.98-141.ipa",
+          "size": 133349488,
+          "minOSVersion": "15.5"
+        },
         {
           "version": "0.9.98",
           "buildVersion": "140",
